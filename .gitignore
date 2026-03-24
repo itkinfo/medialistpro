@@ -1,0 +1,5 @@
+# Ignore generated files and system files
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
